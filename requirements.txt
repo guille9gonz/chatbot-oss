@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+httpx
+sse-starlette
+pydantic
+python-dotenv
+chromadb
+sentence-transformers

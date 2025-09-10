@@ -1,0 +1,2 @@
+Python es un lenguaje de programación de alto nivel.
+FastAPI es un framework asíncrono para APIs.
